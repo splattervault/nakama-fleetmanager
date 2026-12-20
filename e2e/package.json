@@ -1,0 +1,9 @@
+{
+  "name": "splattervault-nakama-fleetmanager-e2e",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end test: two Nakama players matchmake and get a SplatterVault server (against the API mock).",
+  "dependencies": {
+    "@heroiclabs/nakama-js": "2.8.0"
+  }
+}

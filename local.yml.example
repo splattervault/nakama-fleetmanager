@@ -1,0 +1,14 @@
+# Copy to local.yml (git-ignored: it holds your API key) and pass it to Nakama with --config local.yml.
+# Anyone who can read this file or open the Nakama console's Configuration page can see the key.
+name: nakama-splattervault
+logger:
+  level: INFO
+runtime:
+  env:
+    - "SPLATTERVAULT_API_KEY=sv_org_your_key"
+    - "SPLATTERVAULT_GAME_KEY=org_YourGame_your_game_key"
+    - "SPLATTERVAULT_DEFAULT_AREA=us-east"
+    # - "SPLATTERVAULT_MATCH_ID_ARG=-matchId"
+    # - "SPLATTERVAULT_MAX_WAIT=300s"
+session:
+  token_expiry_sec: 7200

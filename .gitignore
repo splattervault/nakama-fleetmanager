@@ -1,0 +1,7 @@
+*.so
+/build/
+/bin/
+.env
+local.yml
+coverage.out
+node_modules/
