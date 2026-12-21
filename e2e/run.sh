@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # End-to-end test in a real Nakama: builds the plugin into a Nakama image (Dockerfile), starts Postgres, the
 # SplatterVault API mock (tools/sdk-mock) and Nakama with the plugin, then two players (nakama-js) sign in, join the
-# matchmaker together and must both get the same server address in the 7301 notification. Needs Docker and Node 22+.
+# matchmaker together and must both get the same server address in the 7301 notification; then the server-to-server
+# update and delete RPCs are called with the http_key and the mock must show the session ended. Needs Docker (the
+# test reads the mock's control API with docker exec) and Node 22+.
 # Nakama shares the mock's network namespace, so the plugin reaches the mock at http://127.0.0.1:8787 (the only
 # http address it accepts). Everything is removed at the end. Ports 7350 and 7351 must be free.
 set -euo pipefail
